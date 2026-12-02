@@ -1,0 +1,6 @@
+{
+  "name": "星盘结构动态演示 · P10 星盘基础",
+  "description": "单元一：星盘结构动态演示（P10 星盘基础）交互式教学动画与 AI 教学视频生成工坊，逐步拆解黄道刻度、十二星座、十二宫位、星体落位、四轴与内部相位连线。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
